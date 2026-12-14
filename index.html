@@ -115,6 +115,7 @@
           <h2 class="section">Recent</h2>
           <ul class="news">
             <li><span class="date">Dec 2026</span><span>Commissioned a multi-function dual-gate driver and overvoltage test platform for 650 V GaN bidirectional switches.</span></li>
+            <li><span class="date">Dec 2026</span><span>Dual-polarity short-circuit protection for bootstrap-supplied GaN half-bridges published open access in <i>Computers &amp; Electrical Engineering</i>: one sensing path catches both bus-voltage dips and spikes and latches off both gate drivers, with no current sensor.</span></li>
             <li><span class="date">Nov 2026</span><span>First-author paper on the isolated stress-dwell test system for bidirectional p-GaN HEMTs published (early access) in <i>IEEE Transactions on Device and Materials Reliability</i>.</span></li>
             <li><span class="date">Nov 2026</span><span>Co-authored paper on the group's integrated robustness test system for wide bandgap devices published (early access) in <i>IEEE JESTPE</i>.</span></li>
             <li><span class="date">Nov 2026</span><span>Released <a href="https://github.com/BerryLiu202/ltspice-data-reducer" target="_blank" rel="noopener">ltspice-data-reducer</a>, an open-source tool for multi-GB LTspice exports.</span></li>
@@ -320,7 +321,7 @@
           <h2 class="section">Engineering toolkit</h2>
           <div class="kit">
             <div><h3 class="sub">Test methods</h3><p>Double and multi-pulse · ZVS pulse · third quadrant · short circuit · UIS · surge · stress-dwell</p></div>
-            <div><h3 class="sub">Gate drive</h3><p>Isolated drivers · Kelvin referencing · GIT current drive · Zener clamping · fail-safe protection</p></div>
+            <div><h3 class="sub">Gate drive</h3><p>Isolated drivers · Kelvin referencing · GIT current drive · Zener clamping · dual-polarity short-circuit protection</p></div>
             <div><h3 class="sub">PCB design</h3><p>Altium Designer · 4-layer stack-ups · loop inductance control · socketed modular boards · Ansys Q3D</p></div>
             <div><h3 class="sub">Measurement</h3><p>Rogowski and coaxial shunt sensing · HV differential probes · Keysight B1505A · Keithley SMUs</p></div>
             <div><h3 class="sub">Firmware and data</h3><p>STM32 HRTIM sequencing · Python instrument control · large-dataset tooling</p></div>
@@ -374,11 +375,12 @@
             <li>1200 V GaN e-HEMT/IGBT and SiC MOSFET/IGBT hybrid switches: the GaN hybrid cut total switching loss by 24% (<a href="https://doi.org/10.1109/WiPDAEurope69886.2026.11746958" target="_blank" rel="noopener">WiPDA Europe 2026</a>).</li>
           </ul>
 
-          <h3 class="sub">Dynamic R<sub>DS(on)</sub> and C<sub>oss</sub> in p-GaN HEMTs · UPM and SUSTech, 2022 to 2025</h3>
+          <h3 class="sub">GaN switching, protection and C<sub>oss</sub> in p-GaN HEMTs · UPM and SUSTech, 2022 to 2025</h3>
           <ul>
             <li>Multi-pulse output capacitance extraction across frequency and drain-bias stress (<a href="https://doi.org/10.1109/TPEL.2026.3651976" target="_blank" rel="noopener">IEEE TPEL 2026</a>).</li>
             <li>SPICE-assisted dynamic on-resistance under synchronous buck transients (<a href="https://doi.org/10.1016/j.compeleceng.2024.109410" target="_blank" rel="noopener">CAEE 2024</a>) and oscillation mitigation (<a href="https://doi.org/10.1016/j.microrel.2023.115293" target="_blank" rel="noopener">MR 2024</a>).</li>
-            <li>Fail-safe protection for GaN LLC half-bridges and thermal management of surface-mount GaN.</li>
+            <li>Dual-polarity bus-transient protection for bootstrap-supplied 200 V p-GaN half-bridges in TCM and LLC converters: RC sensing, an absolute-value stage and a latched comparator shut down both gate drivers without a current sensor, laid out on a 4-layer PCB. A worst-case tolerance stack-up sets the comparator threshold window (<a href="https://doi.org/10.1016/j.compeleceng.2026.111762" target="_blank" rel="noopener">CAEE 2026</a>, <a href="https://doi.org/10.1109/icsys65149.2025.11379889" target="_blank" rel="noopener">ICSyS 2025</a>).</li>
+            <li>SPICE-assisted thermal management of surface-mount GaN, validated on a hard-switching bench (<a href="https://doi.org/10.1109/ideas62193.2025.11157305" target="_blank" rel="noopener">IEEE IDEAS 2025</a>).</li>
           </ul>
 
           <h3 class="sub">Earlier work</h3>
@@ -455,7 +457,7 @@
               <div class="tl-where">ALPER Centre, Universiti Putra Malaysia</div>
               <ul>
                 <li>Dynamic on-resistance, charge trapping, gate reliability and switching oscillation in Schottky p-GaN HEMTs using multi-pulse platforms and SPICE-assisted analysis.</li>
-                <li>Fault-protection circuits for bootstrap-driven GaN half-bridges and LLC converters; EMT modelling of an 11 kV/400 V distribution network.</li>
+                <li>Dual-polarity short-circuit protection for bootstrap-driven GaN half-bridges in TCM and LLC converters (<i>Computers &amp; Electrical Engineering</i>, 2026); EMT modelling of an 11 kV/400 V distribution network.</li>
               </ul>
             </li>
             <li>
@@ -557,6 +559,7 @@
   <script>
     // ---------- publications (edit here to add new papers) ----------
     const PUBS = [
+      { y: 2026, t: "j", f: true,  title: "Simulation-Based Design and Evaluation of Fast Dual-Polarity Bus-Transient Protection for Bootstrap-Supplied p-GaN Half-Bridges Under Near-Soft-Switching Conditions", a: "X. Liu, S. Shafie, M. A. M. Radzi, N. Azis, A. H. A. Karim", v: "Computers & Electrical Engineering, 142, 111762 (open access)", doi: "10.1016/j.compeleceng.2026.111762" },
       { y: 2026, t: "j", f: true,  title: "A Stress-Dwell Technique for Current-Collapse Evaluation in Bidirectional Normally-Off p-GaN HEMTs", a: "X. Liu, H. Ayala, A. Mahmood, M. Zhang, J. Ortiz Gonzalez, O. Alatise", v: "IEEE Transactions on Device and Materials Reliability, early access", doi: "10.1109/TDMR.2026.3751157" },
       { y: 2026, t: "j", f: true,  title: "Output Capacitance Extraction of p-GaN HEMTs Under Multi Pulse Switching Across Variable Frequencies and Drain-Bias Stress", a: "X. Liu, J. Chen, S. Wang, S. Wu, Z. Jiang, M. A. M. Radzi, N. Azis, S. Shafie, M. Hua", v: "IEEE Transactions on Power Electronics, 41(6), 8927 to 8937", doi: "10.1109/TPEL.2026.3651976" },
       { y: 2026, t: "c", f: true,  title: "Evaluation of Third Quadrant Dynamic On-resistance and Thermal Impedance of GaN e-HEMTs using Converter Level Switching Tests", a: "X. Liu, H. Ayala, J. Ortiz Gonzalez, A. Deb, A. Mahmood, O. Alatise", v: "IEEE Energy Conversion Congress and Expo Europe (ECCE Europe), Valencia", doi: "10.1109/ECCEEUROPE67962.2026.11737951" },
